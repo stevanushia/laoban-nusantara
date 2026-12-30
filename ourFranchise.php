@@ -343,6 +343,16 @@ include_once __DIR__."/template/header.php"; ?>
                     'assets/images/outlet/pekanbaru3.jpg'
                 ]
             },
+            {
+                id: 'location19',
+                name: 'Laoban Kopitiam Yogyakarta',
+                mapSrc: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15814.154235813863!2d110.36782725251223!3d-7.732553276571763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a590009f0d457%3A0x5a80aa80e5827e11!2sLaoban%20Distrik%20Yogyakarta!5e0!3m2!1sid!2sid!4v1798534381521!5m2!1sid!2sid', // replace with actual map URL
+                images: [
+                    'assets/images/outlet/pekanbaru1.jpg', // replace with actual image paths
+                    'assets/images/outlet/pekanbaru2.jpg',
+                    'assets/images/outlet/pekanbaru3.jpg'
+                ]
+            },
             // Add more locations as needed
         ];
 
